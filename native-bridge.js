@@ -19,9 +19,9 @@
   // with the real unit IDs, right before release. Never tap your own live ads.
   const LIVE = false;
   const UNITS = LIVE ? {
-    rewarded: isIOS ? 'ca-app-pub-9967546462971667/IOS_REWARDED' : 'ca-app-pub-9967546462971667/ANDROID_REWARDED',
-    interstitial: isIOS ? 'ca-app-pub-9967546462971667/IOS_INTERSTITIAL' : 'ca-app-pub-9967546462971667/ANDROID_INTERSTITIAL',
-    banner: isIOS ? 'ca-app-pub-9967546462971667/IOS_BANNER' : 'ca-app-pub-9967546462971667/ANDROID_BANNER',
+    rewarded: isIOS ? 'ca-app-pub-9967546462971667/8405586040' : 'ca-app-pub-9967546462971667/3392932511',
+    interstitial: isIOS ? 'ca-app-pub-9967546462971667/9958340865' : 'ca-app-pub-9967546462971667/6716440717',
+    banner: isIOS ? 'ca-app-pub-9967546462971667/4466341038' : 'ca-app-pub-9967546462971667/9057543929',
   } : {
     rewarded: isIOS ? 'ca-app-pub-3940256099942544/1712485313' : 'ca-app-pub-3940256099942544/5224354917',
     interstitial: isIOS ? 'ca-app-pub-3940256099942544/4411468910' : 'ca-app-pub-3940256099942544/1033173712',
